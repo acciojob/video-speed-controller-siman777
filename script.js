@@ -44,20 +44,24 @@ const play = document.querySelector(".play-bar");
 play.addEventListener("click", () => {
     if (video.paused) {
         video.play();
-        play.textContent = "❚ ❚";
+        play.innerHTML = `&#10074 &#10074`;
     }
     else {
         video.pause();
-        play.textContent = "►"
+        play.innerHTML = `&#9658`;
     }
 })
 
 
 
+const volumeInput = document.querySelector(".v");
+const setVolumeButton = document.querySelector(".set_volume");
+function updateVolume() {
+    const volume = volumeInput.valueAsNumber;
 
-const set_volume = document.querySelector(".set_volume");
-set_volume.addEventListener("click", (e) => {
-    e.preventDefault();
-    const v = Number(document.querySelector(".v").value);
-    video.volume = v;
-})
+    if (volume >= 0 && volume <= 1) {
+        video.volume = volume;
+    }
+}
+
+setVolumeButton.addEventListener("click", updateVolume);
