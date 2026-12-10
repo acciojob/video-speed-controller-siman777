@@ -1,2 +1,17 @@
+.wrapper{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
 
-/* Your CSS Code here. */
+.progress{
+    height: 8px;
+    background:#ddd;
+}
+
+.progress-filled{
+    width: 0%;
+    height: 100%;
+    background-color: orange;
+}
