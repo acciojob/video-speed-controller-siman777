@@ -44,11 +44,11 @@ const play = document.querySelector(".play-bar");
 play.addEventListener("click", () => {
     if (video.paused) {
         video.play();
-        play.innerHTML = `&#10074 &#10074`;
+        play.textContent = "❚ ❚"
     }
     else {
         video.pause();
-        play.innerHTML = `&#9658`;
+        play.textContent = "►";
     }
 })
 
