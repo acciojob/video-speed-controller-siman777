@@ -21,11 +21,12 @@ video.addEventListener("timeupdate",()=>{
 })
 
 
-const speedBar = document.querySelector(".speed-bar");
+const set_speed = document.querySelector(".set_speed");
 
-speedBar.addEventListener("click", () => {
-    video.playbackRate = 2;
-    speedBar.textContent = "2x";
+set_speed.addEventListener("click", (e) => {
+    e.preventDefault();
+    const val=Number(document.querySelector(".s").value);
+    video.playbackRate = val;
 })
 
 
@@ -55,7 +56,8 @@ play.addEventListener("click", () => {
 
 
 const set_volume = document.querySelector(".set_volume");
-set_volume.addEventListener("click", () => {
+set_volume.addEventListener("click", (e) => {
+    e.preventDefault();
     const v = Number(document.querySelector(".v").value);
     video.volume = v;
 })
