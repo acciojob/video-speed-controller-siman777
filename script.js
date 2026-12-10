@@ -65,3 +65,4 @@ function updateVolume() {
 }
 
 setVolumeButton.addEventListener("click", updateVolume);
+volumeInput.addEventListener("input", updateVolume);
